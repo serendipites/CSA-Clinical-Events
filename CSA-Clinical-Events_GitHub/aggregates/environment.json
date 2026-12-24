@@ -1,0 +1,10 @@
+{
+  "python": "3.13.9",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.3",
+  "batch": 8,
+  "current": "c64055b776c802549fe0201b632b17a5fce9aa07ff5baefbbf58aefe6df651a3",
+  "archived": "ba70cd258602e1d71e8c795a36d54cf7c2be4a7efaaecfd4f2e930f69a4d4a54",
+  "seed42_prediction_replay": true
+}

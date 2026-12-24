@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the accompanying manuscript when using the implementation."
+title: "CSA-Clinical-Events: Compositional Span Alignment for Chinese Clinical Event Extraction"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Chen
+    given-names: Guannan
+    orcid: https://orcid.org/0009-0001-7242-393X
+  - family-names: Li
+    given-names: Yuanhong
+    orcid: https://orcid.org/0009-0005-0194-9132
+  - family-names: Zhang
+    given-names: Wenyu
+    orcid: https://orcid.org/0009-0009-2669-1114
+  - family-names: Liu
+    given-names: Rundong
+    orcid: https://orcid.org/0009-0005-4967-0915
+  - family-names: Li
+    given-names: Jingjing
+    orcid: https://orcid.org/0009-0007-1423-4405
+  - family-names: Zhang
+    given-names: Ronghua
+    orcid: https://orcid.org/0009-0002-5959-757X

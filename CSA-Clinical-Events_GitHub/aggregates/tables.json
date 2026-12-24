@@ -1,0 +1,590 @@
+{
+ "audit": [
+  "Training supervision by alignment policy across 6,999 event annotations.",
+  "6,999 个训练事件在五种对齐策略下的监督覆盖情况。",
+  "Policy|Missing|Collisions|Windowed|All fields|Usable links",
+  [
+   24,
+   13,
+   14,
+   16,
+   14,
+   19
+  ],
+  [
+   [
+    "None",
+    "797",
+    "241",
+    "5,961",
+    "5,673",
+    "5,720"
+   ],
+   [
+    "Dictionary",
+    "768",
+    "242",
+    "5,989",
+    "5,700",
+    "5,740"
+   ],
+   [
+    "Composition",
+    "488",
+    "242",
+    "6,269",
+    "5,974",
+    "6,081"
+   ],
+   [
+    "Original",
+    "550",
+    "242",
+    "6,207",
+    "5,915",
+    "6,012"
+   ],
+   [
+    "Full",
+    "459",
+    "243",
+    "6,297",
+    "6,001",
+    "6,101"
+   ]
+  ]
+ ],
+ "internal": [
+  "Internal results across five seeds per condition. All values are percentages.",
+  "内部评估结果。每种配置运行五个种子，数值均为百分制。",
+  "Extractor|Policy|Dev|Event ± SD|Edge ± SD|Site|Feature",
+  [
+   19,
+   18,
+   9,
+   18,
+   18,
+   8,
+   10
+  ],
+  [
+   [
+    "GPLinker",
+    "None",
+    "66.10",
+    "62.63 ± 0.52",
+    "60.63 ± 0.48",
+    "64.73",
+    "57.28"
+   ],
+   [
+    "GPLinker",
+    "Dictionary",
+    "65.65",
+    "63.11 ± 0.78",
+    "61.13 ± 0.68",
+    "66.31",
+    "56.94"
+   ],
+   [
+    "GPLinker",
+    "Composition",
+    "68.24",
+    "65.41 ± 0.87",
+    "64.46 ± 0.57",
+    "71.27",
+    "58.74"
+   ],
+   [
+    "GPLinker",
+    "Original",
+    "68.31",
+    "65.45 ± 0.50",
+    "64.12 ± 0.51",
+    "71.37",
+    "57.90"
+   ],
+   [
+    "GPLinker",
+    "Full",
+    "68.83",
+    "66.46 ± 0.55",
+    "65.36 ± 0.62",
+    "72.51",
+    "59.34"
+   ],
+   [
+    "MedEventGP",
+    "None",
+    "65.47",
+    "62.32 ± 0.86",
+    "59.29 ± 0.49",
+    "62.94",
+    "56.35"
+   ],
+   [
+    "MedEventGP",
+    "Dictionary",
+    "65.73",
+    "62.89 ± 0.97",
+    "60.39 ± 1.37",
+    "65.01",
+    "56.63"
+   ],
+   [
+    "MedEventGP",
+    "Composition",
+    "67.91",
+    "65.04 ± 0.84",
+    "63.95 ± 0.85",
+    "70.81",
+    "58.21"
+   ],
+   [
+    "MedEventGP",
+    "Original",
+    "68.09",
+    "64.58 ± 0.71",
+    "63.35 ± 0.45",
+    "70.61",
+    "57.35"
+   ],
+   [
+    "MedEventGP",
+    "Full",
+    "67.82",
+    "65.77 ± 1.05",
+    "64.98 ± 0.97",
+    "71.96",
+    "59.12"
+   ]
+  ]
+ ],
+ "paired": [
+  "Within-architecture differences in internal strict event F1, in percentage points with paired 95% intervals.",
+  "同一架构内严格事件 F1 的差值与配对 95% 区间，单位为百分点。",
+  "Contrast|GPLinker|MedEventGP",
+  [
+   34,
+   33,
+   33
+  ],
+  [
+   [
+    "Dictionary − None",
+    "+0.48 [−0.51, +1.50]",
+    "+0.56 [−0.26, +1.38]"
+   ],
+   [
+    "Composition − None",
+    "+2.78 [+1.45, +4.07]",
+    "+2.72 [+1.48, +4.00]"
+   ],
+   [
+    "Full − Dictionary",
+    "+3.35 [+2.15, +4.52]",
+    "+2.88 [+1.71, +4.09]"
+   ],
+   [
+    "Full − Composition",
+    "+1.05 [+0.15, +2.01]",
+    "+0.73 [−0.24, +1.75]"
+   ],
+   [
+    "Full − Original",
+    "+1.01 [+0.08, +2.02]",
+    "+1.19 [+0.09, +2.38]"
+   ],
+   [
+    "Full − None",
+    "+3.83 [+2.38, +5.28]",
+    "+3.45 [+2.15, +4.70]"
+   ]
+  ]
+ ],
+ "literal": [
+  "Strict event recall by literal availability of the canonical core. Mean counts and recall (%) across five seeds.",
+  "按规范主体能否在原文中逐字找到分层。报告五个种子的平均严格命中数及召回率（%）。",
+  "Extractor|Policy|Absent TP|Recall / 109|Literal TP|Recall / 790",
+  [
+   20,
+   18,
+   15,
+   16,
+   15,
+   16
+  ],
+  [
+   [
+    "GPLinker",
+    "Dictionary",
+    "5.8",
+    "5.32",
+    "532.6",
+    "67.42"
+   ],
+   [
+    "GPLinker",
+    "Composition",
+    "35.2",
+    "32.29",
+    "536.8",
+    "67.95"
+   ],
+   [
+    "GPLinker",
+    "Full",
+    "41.6",
+    "38.17",
+    "540.2",
+    "68.38"
+   ],
+   [
+    "MedEventGP",
+    "Dictionary",
+    "5.8",
+    "5.32",
+    "530.6",
+    "67.16"
+   ],
+   [
+    "MedEventGP",
+    "Composition",
+    "34.6",
+    "31.74",
+    "533.6",
+    "67.54"
+   ],
+   [
+    "MedEventGP",
+    "Full",
+    "41.4",
+    "37.98",
+    "533.4",
+    "67.52"
+   ]
+  ]
+ ],
+ "external": [
+  "Exploratory transfer to 400 C-EMRs histories. Seven conditions had five retained checkpoints each.",
+  "400 篇 C-EMRs 现病史的探索性迁移评估。七种配置各有五份保留权重。",
+  "Extractor|Policy|Event ± SD|Edge|Pain|Other|Other edge",
+  [
+   19,
+   18,
+   19,
+   10,
+   10,
+   10,
+   14
+  ],
+  [
+   [
+    "GPLinker",
+    "Dictionary",
+    "37.35 ± 0.20",
+    "24.71",
+    "9.73",
+    "38.75",
+    "25.08"
+   ],
+   [
+    "GPLinker",
+    "Composition",
+    "37.96 ± 0.40",
+    "27.99",
+    "32.38",
+    "38.42",
+    "24.82"
+   ],
+   [
+    "GPLinker",
+    "Original",
+    "38.27 ± 0.38",
+    "28.19",
+    "32.54",
+    "38.73",
+    "24.95"
+   ],
+   [
+    "GPLinker",
+    "Full",
+    "38.15 ± 0.16",
+    "28.01",
+    "33.37",
+    "38.54",
+    "24.73"
+   ],
+   [
+    "MedEventGP",
+    "Dictionary",
+    "35.67 ± 0.62",
+    "23.53",
+    "8.48",
+    "37.06",
+    "23.52"
+   ],
+   [
+    "MedEventGP",
+    "Composition",
+    "36.38 ± 0.20",
+    "26.24",
+    "31.94",
+    "36.74",
+    "22.92"
+   ],
+   [
+    "MedEventGP",
+    "Full",
+    "36.44 ± 0.52",
+    "26.47",
+    "31.64",
+    "36.83",
+    "23.20"
+   ]
+  ]
+ ],
+ "decomp": [
+  "External differences after adding composition to the dictionary. Percentage points with paired 95% intervals.",
+  "在词典上加入组合对齐后的外部差值及配对 95% 区间，单位为百分点。",
+  "Outcome|GPLinker|MedEventGP",
+  [
+   33,
+   33.5,
+   33.5
+  ],
+  [
+   [
+    "All events",
+    "+0.80 [+0.41, +1.17]",
+    "+0.77 [+0.34, +1.19]"
+   ],
+   [
+    "All edges",
+    "+3.30 [+2.59, +4.01]",
+    "+2.94 [+2.30, +3.57]"
+   ],
+   [
+    "Pain events",
+    "+23.64 [+19.30, +27.86]",
+    "+23.16 [+18.96, +27.41]"
+   ],
+   [
+    "Other events",
+    "−0.22 [−0.46, +0.01]",
+    "−0.22 [−0.51, +0.06]"
+   ],
+   [
+    "Other edges",
+    "−0.35 [−0.63, −0.08]",
+    "−0.32 [−0.61, −0.04]"
+   ]
+  ]
+ ],
+ "replay": [
+  "Strict event F1 (%) by training and decoding policy.",
+  "训练策略与解码策略的交叉回放结果（严格事件 F1，%）。",
+  "Training|Decoding|GPLinker|MedEventGP",
+  [
+   25,
+   25,
+   25,
+   25
+  ],
+  [
+   [
+    "Dictionary",
+    "Dictionary",
+    "63.11",
+    "62.89"
+   ],
+   [
+    "Dictionary",
+    "Full",
+    "63.11",
+    "62.89"
+   ],
+   [
+    "Full",
+    "Dictionary",
+    "62.30",
+    "61.58"
+   ],
+   [
+    "Full",
+    "Full",
+    "66.46",
+    "65.77"
+   ]
+  ]
+ ],
+ "subgroups": [
+  "Strict recall (%) for events with absent canonical cores, from the dictionary-only to the full policy.",
+  "规范主体缺失事件的严格召回率（仅词典 → 完整，%）。",
+  "Subgroup|GPLinker|MedEventGP",
+  [
+   46,
+   27,
+   27
+  ],
+  [
+   [
+    "Pain (48 events, 37 documents)",
+    "0.00 → 66.25",
+    "0.00 → 65.83"
+   ],
+   [
+    "Other (61 events, 48 documents)",
+    "9.51 → 16.07",
+    "9.51 → 16.07"
+   ]
+  ]
+ ],
+ "rules": [
+  "All 19 candidate mappings in the extension screen. Numerators count distinct supporting texts.",
+  "扩展阶段筛选的全部 19 个候选映射。分子为支持映射的去重文本数。",
+  "Surface|Core|Value|Support|Decision",
+  [
+   28,
+   19,
+   12,
+   14,
+   27
+  ],
+  [
+   [
+    "鳞状细胞癌",
+    "鳞癌",
+    "N/A",
+    "10/11",
+    "Retained"
+   ],
+   [
+    "黑蒙",
+    "黑朦",
+    "N/A",
+    "10/10",
+    "Retained"
+   ],
+   [
+    "寒战",
+    "寒颤",
+    "N/A",
+    "30/31",
+    "Core conflict"
+   ],
+   [
+    "反酸",
+    "返酸",
+    "N/A",
+    "7/35",
+    "Core conflict"
+   ],
+   [
+    "黑曚",
+    "黑朦",
+    "N/A",
+    "1/6",
+    "Ambiguous"
+   ],
+   [
+    "黑曚",
+    "黒朦",
+    "N/A",
+    "5/6",
+    "Ambiguous"
+   ],
+   [
+    "眼黄",
+    "黄染",
+    "眼",
+    "10/10",
+    "Retained"
+   ],
+   [
+    "身黄",
+    "黄染",
+    "身",
+    "9/10",
+    "Retained"
+   ],
+   [
+    "阴道流血",
+    "出血",
+    "阴道",
+    "10/12",
+    "Retained"
+   ],
+   [
+    "高热",
+    "发热",
+    "高",
+    "5/6",
+    "Retained"
+   ],
+   [
+    "低热",
+    "发热",
+    "低",
+    "6/7",
+    "Retained"
+   ],
+   [
+    "体重无明显变化",
+    "体重变化",
+    "明显",
+    "17/35",
+    "Ambiguous"
+   ],
+   [
+    "体重无明显变化",
+    "体重改变",
+    "明显",
+    "22/35",
+    "Ambiguous"
+   ],
+   [
+    "体重未见明显下降",
+    "体重下降",
+    "明显",
+    "14/14",
+    "Retained"
+   ],
+   [
+    "体重无明显改变",
+    "体重改变",
+    "明显",
+    "6/6",
+    "Retained"
+   ],
+   [
+    "体重无明显减轻",
+    "体重减轻",
+    "明显",
+    "5/5",
+    "Retained"
+   ],
+   [
+    "咳白色泡沫痰",
+    "咳痰",
+    "白色",
+    "3/5",
+    "Low support"
+   ],
+   [
+    "咳白色黏痰",
+    "咳痰",
+    "白色",
+    "2/2",
+    "Retained"
+   ],
+   [
+    "咳少量白色粘痰",
+    "咳痰",
+    "白色",
+    "2/2",
+    "Retained"
+   ]
+  ]
+ ]
+}

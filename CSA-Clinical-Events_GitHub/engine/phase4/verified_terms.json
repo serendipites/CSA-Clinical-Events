@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "provenance": "Initial mappings are supported by cited medical sources and occur in the training split. They have not received independent clinician annotation. Retain only after clinical review for a paper-grade lexicon.",
+  "verified": {
+    "core_name": {
+      "心力衰竭": ["心衰"],
+      "肝功能异常": ["肝功异常"]
+    },
+    "anatomy_list": {},
+    "character": {}
+  },
+  "source_review": [
+    {
+      "field": "core_name",
+      "canonical": "心力衰竭",
+      "alias": "心衰",
+      "basis": "中国心力衰竭诊断和治疗指南将心衰作为心力衰竭简称",
+      "source": "https://rs.yiigle.com/cmaid/1495488"
+    },
+    {
+      "field": "core_name",
+      "canonical": "肝功能异常",
+      "alias": "肝功异常",
+      "basis": "中华医学会消化病学分会页面使用肝功异常简称，并在正文使用肝功能异常全称",
+      "source": "https://csg.cma.org.cn/csg/a/ua28kr"
+    }
+  ]
+}

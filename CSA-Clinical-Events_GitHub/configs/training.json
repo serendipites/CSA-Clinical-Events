@@ -1,0 +1,20 @@
+{
+  "encoder": "mcbert",
+  "smoke": false,
+  "epochs": 1000,
+  "patience": 60,
+  "batch_size": 8,
+  "lr": 2e-05,
+  "head_lr": 0.001,
+  "weight_decay": 0.01,
+  "link_threshold": 0.0,
+  "span_threshold": 0.0,
+  "lr_patience": 10,
+  "min_delta": 0.0001,
+  "max_length": 384,
+  "stride": 96,
+  "bf16": true,
+  "device": "cuda",
+  "keep": true,
+  "selection": "max_dev_strict_micro_F1"
+}

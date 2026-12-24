@@ -1,0 +1,6 @@
+﻿mode,affirmed,all_fields_in_one_window,ambiguous_attribute,ambiguous_core,attribute_not_found,attributes,compositional_events,core_alias_used,core_collision,core_not_found,cores_in_windows,documents,events,multi_window_docs,negated,repeated_core,token_boundary_or_window_loss,uncertain,windows,usable_links
+raw,3883,5673,20,164,452,7927,0,0,241,797,5961,1268,6999,5,2814,1026,0,302,1273,5720
+v5,3883,5915,26,171,452,7927,239,8,242,550,6207,1268,6999,5,2814,1043,0,302,1273,6012
+expanded,3883,6001,32,172,452,7927,309,28,243,459,6297,1268,6999,5,2814,1046,0,302,1273,6101
+dictionary,3883,5700,20,164,452,7927,0,28,242,768,5989,1268,6999,5,2814,1027,0,302,1273,5740
+composition,3883,5974,32,172,452,7927,309,0,242,488,6269,1268,6999,5,2814,1045,0,302,1273,6081

@@ -1,0 +1,10 @@
+{
+  "repo": "https://github.com/YangzlTHU/C-EMRs",
+  "rev": "41f95d456fd5cc05dbc49e1126e751e568de4736",
+  "source": "https://raw.githubusercontent.com/YangzlTHU/C-EMRs/41f95d456fd5cc05dbc49e1126e751e568de4736/Data.rar",
+  "git_sha1": "371bf7923d92263feb6774b7ee4173ac86c5f697",
+  "sha256": "410115e75b249cd3a3dfcb3cdd7ebe89f3689a8afa00eaed1bc3c4470ee065b4",
+  "size": 8810355,
+  "license": null,
+  "paper": "https://www.nature.com/articles/s41598-018-24389-w"
+}

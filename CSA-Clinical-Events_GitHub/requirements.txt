@@ -1,0 +1,6 @@
+-r requirements-figures.txt
+torch==2.8.0
+transformers==4.57.3
+tokenizers==0.22.2
+safetensors==0.8.0
+requests==2.34.2

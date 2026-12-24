@@ -1,0 +1,241 @@
+{
+  "training_code": "0b844a25d4b877ae670d103c077afbde35bc35eb94af5c3ac6f35b9d4c13872c",
+  "rules_code": "464d518a8d9efc3922be6115ae8bbb5dbdac41f89a34ebf589e047e64bc846e1",
+  "primary": "strict_micro",
+  "comparison": "v5 minus gplinker with identical V5 terms",
+  "evaluation": "calibration_exploratory",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "modes": {
+    "raw": {
+      "verified": {
+        "core_name": {},
+        "anatomy_list": {},
+        "character": {}
+      },
+      "sites": [],
+      "compounds": {}
+    },
+    "v5": {
+      "verified": {
+        "core_name": {
+          "心力衰竭": [
+            "心衰"
+          ],
+          "肝功能异常": [
+            "肝功异常"
+          ]
+        },
+        "anatomy_list": {},
+        "character": {}
+      },
+      "sites": [
+        "右下腹",
+        "右侧胸",
+        "咽",
+        "头",
+        "左侧胸",
+        "胸",
+        "腰",
+        "腹",
+        "骨"
+      ],
+      "compounds": {}
+    },
+    "expanded": {
+      "verified": {
+        "core_name": {
+          "心力衰竭": [
+            "心衰"
+          ],
+          "肝功能异常": [
+            "肝功异常"
+          ],
+          "鳞癌": [
+            "鳞状细胞癌"
+          ],
+          "黑朦": [
+            "黑蒙"
+          ]
+        },
+        "anatomy_list": {},
+        "character": {}
+      },
+      "sites": [
+        "右下腹",
+        "右侧胸",
+        "咽",
+        "头",
+        "左侧胸",
+        "胸",
+        "腰",
+        "腹",
+        "骨"
+      ],
+      "compounds": {
+        "眼黄": [
+          "黄染",
+          "anatomy_list",
+          "眼"
+        ],
+        "身黄": [
+          "黄染",
+          "anatomy_list",
+          "身"
+        ],
+        "阴道流血": [
+          "出血",
+          "anatomy_list",
+          "阴道"
+        ],
+        "高热": [
+          "发热",
+          "character",
+          "高"
+        ],
+        "低热": [
+          "发热",
+          "character",
+          "低"
+        ],
+        "体重未见明显下降": [
+          "体重下降",
+          "character",
+          "明显"
+        ],
+        "体重无明显改变": [
+          "体重改变",
+          "character",
+          "明显"
+        ],
+        "体重无明显减轻": [
+          "体重减轻",
+          "character",
+          "明显"
+        ],
+        "咳白色黏痰": [
+          "咳痰",
+          "character",
+          "白色"
+        ],
+        "咳少量白色粘痰": [
+          "咳痰",
+          "character",
+          "白色"
+        ]
+      }
+    },
+    "dictionary": {
+      "verified": {
+        "core_name": {
+          "心力衰竭": [
+            "心衰"
+          ],
+          "肝功能异常": [
+            "肝功异常"
+          ],
+          "鳞癌": [
+            "鳞状细胞癌"
+          ],
+          "黑朦": [
+            "黑蒙"
+          ]
+        },
+        "anatomy_list": {},
+        "character": {}
+      },
+      "sites": [],
+      "compounds": {}
+    },
+    "composition": {
+      "verified": {
+        "core_name": {},
+        "anatomy_list": {},
+        "character": {}
+      },
+      "sites": [
+        "右下腹",
+        "右侧胸",
+        "咽",
+        "头",
+        "左侧胸",
+        "胸",
+        "腰",
+        "腹",
+        "骨"
+      ],
+      "compounds": {
+        "眼黄": [
+          "黄染",
+          "anatomy_list",
+          "眼"
+        ],
+        "身黄": [
+          "黄染",
+          "anatomy_list",
+          "身"
+        ],
+        "阴道流血": [
+          "出血",
+          "anatomy_list",
+          "阴道"
+        ],
+        "高热": [
+          "发热",
+          "character",
+          "高"
+        ],
+        "低热": [
+          "发热",
+          "character",
+          "低"
+        ],
+        "体重未见明显下降": [
+          "体重下降",
+          "character",
+          "明显"
+        ],
+        "体重无明显改变": [
+          "体重改变",
+          "character",
+          "明显"
+        ],
+        "体重无明显减轻": [
+          "体重减轻",
+          "character",
+          "明显"
+        ],
+        "咳白色黏痰": [
+          "咳痰",
+          "character",
+          "白色"
+        ],
+        "咳少量白色粘痰": [
+          "咳痰",
+          "character",
+          "白色"
+        ]
+      }
+    }
+  },
+  "split": {
+    "train": "9ab9f24f6bd09273b22c9deb08adf51b0a918e64c43f5af40c5801436c8d1117",
+    "selection": "a4d8c3d64838122b05d5c43f0a91a512841bbb3fc69e9052962b210d6e34dfcf",
+    "calibration": "bee1cda345335b5b36da0488e62f4a23cad78397e557d64145be16cb3b1c2dab"
+  },
+  "CHIP-CDEE": {
+    "repository": "Aunderline/CHIP-CDEE",
+    "commit": "92a3261f9e48952f61dcb2b8e8e2458d0f6e39ba",
+    "source_url": "https://huggingface.co/datasets/Aunderline/CHIP-CDEE/tree/92a3261f9e48952f61dcb2b8e8e2458d0f6e39ba",
+    "raw_sha256": {
+      "train": "16203121a38ada53be91e114af0b460c3b3a8eff8f342c3c4faef74c7fc94324",
+      "dev": "4b54bab1fd9bd82a077f6f3cb9dcfefd407278de3503b643a07fea1b26bf5ed6",
+      "test": "e1e7f7f688c6482f330cd04be76d02e1432104c94d364dddc7401637859f52e4"
+    }
+  }
+}
